@@ -1,0 +1,29 @@
+{
+  "name": "vikunja-mcp",
+  "version": "0.1.0",
+  "description": "MCP server bridging Claude to a self-hosted Vikunja instance",
+  "main": "dist/index.js",
+  "bin": {
+    "vikunja-mcp": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": ["dist", "README.md"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.5.0"
+  }
+}
